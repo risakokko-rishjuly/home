@@ -163,55 +163,6 @@ nav {
   color: var(--ink);
 }
 
-/* ===================== NOTICE（原画展のお知らせ） ===================== */
-#notice { padding: 56px 40px 8px; }
-.notice-inner { max-width: 720px; margin: 0 auto; }
-.notice-label {
-  text-align: center;
-  font-size: 13px;
-  letter-spacing: 0.28em;
-  color: var(--ink-light);
-  margin-bottom: 20px;
-}
-.notice-card {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 36px;
-  padding: 20px 28px;
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  text-decoration: none;
-  color: inherit;
-  transition: opacity 0.2s;
-}
-.notice-card:hover { opacity: 0.7; }
-.notice-thumb {
-  flex: 0 0 200px;
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;
-  object-fit: cover;
-  aspect-ratio: 1 / 1;
-  display: block;
-  background: var(--white);
-}
-.notice-text { min-width: 0; }
-.notice-title {
-  font-size: 16px;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  line-height: 1.7;
-  margin-bottom: 4px;
-}
-.notice-sub {
-  font-size: 14px;
-  color: var(--ink-mid);
-  letter-spacing: 0.07em;
-  line-height: 1.8;
-}
-
 /* ===================== EHON ===================== */
 #ehon { background: var(--bg); }
 .ehon-list { display: flex; flex-direction: column; gap: 80px; }
@@ -774,9 +725,6 @@ nav {
   .nav-links a { font-size: 10px; letter-spacing: 0.06em; white-space: nowrap; }
   #top { padding-top: 92px; }
   .section-wrap { padding: 60px 24px; }
-  #notice { padding: 40px 24px 0; }
-  .notice-card { flex-direction: column; text-align: center; gap: 16px; padding: 24px 20px; }
-  .notice-thumb { flex-basis: auto; width: 140px; height: 140px; }
   .ehon-item { flex-direction: column; gap: 16px; }
   .ehon-img-wrap { width: 75%; max-width: 260px; }
   .ehon-text { padding-top: 0; }
@@ -829,20 +777,6 @@ nav {
   </div>
 </section>
 
-<!-- NOTICE -->
-<section id="notice">
-  <div class="notice-inner">
-    <p class="notice-label">おしらせ</p>
-    <a href="post-20261006-erzt.html" class="notice-card">
-      <img class="notice-thumb" src="images/chiipen.jpg" alt="りさこっこ原画展＆絵本販売会">
-      <div class="notice-text">
-        <p class="notice-title">りさこっこ原画展＆絵本販売会</p>
-        <p class="notice-sub">絵本『ちぃちゃんの おいしい ぷりん』</p>
-      </div>
-    </a>
-  </div>
-</section>
-
 <!-- EHON -->
 <section id="ehon" class="section-wrap">
   <div class="section-inner">
@@ -851,6 +785,19 @@ nav {
       <h2 class="section-title-en">books</h2>
     </div>
     <div class="ehon-list" id="ehonList">
+
+      <div class="ehon-item reveal">
+        <div class="ehon-img-wrap">
+          <a href="https://ehon.alphapolis.co.jp/content/detail/8908" target="_blank" rel="noopener"><img src="images/book6.png" alt="ちぃちゃんのおむかえまだかな"></a>
+        </div>
+        <div class="ehon-text">
+          <p class="ehon-title">『ちぃちゃんの おむかえ まだかな』</p>
+          <p class="ehon-desc">ぺんぎんの　ちぃちゃんは<br>おかあさんの　おむかえを<br>まっています。<br><br>おかあさん　まだかな……<br>ちぃちゃんの　おむねは<br>とくとく　どっきん。<br><br>あるひの　ゆうぐれ、<br>おむかえの　じかんの　おはなしです。</p>
+          <div class="ehon-links">
+            <a href="https://ehon.alphapolis.co.jp/content/detail/8908" target="_blank" rel="noopener" class="ehon-ehon" title="絵本ひろば">📖</a>
+          </div>
+        </div>
+      </div>
 
       <div class="ehon-item reveal">
         <div class="ehon-img-wrap">
@@ -976,6 +923,14 @@ nav {
     </div>
     <div class="more-list">
       <div class="more-featured">
+        <!-- 写真差し替え: images/more3.jpg ／ リンク先ができたらdivをaに変更 -->
+        <div class="more-featured-item">
+          <div class="more-featured-photo">
+            <img src="images/more3.jpg" alt="“暮らしの味わいびと”のためのお絵描き会" onerror="this.parentElement.innerHTML='写真準備中';">
+          </div>
+          <p class="more-featured-title">“暮らしの味わいびと”<br>のためのお絵描き会</p>
+          <p class="more-featured-desc">季節と画材を五感で楽しむ<br>お絵描き時間</p>
+        </div>
         <!-- 写真差し替え: images/more1.jpg -->
         <a href="https://risakokko.jp/post-20260701-9qf6.html" class="more-featured-item">
           <div class="more-featured-photo">
